@@ -13,7 +13,10 @@ document.addEventListener('DOMContentLoaded', () => {
   let mouseX = 0, mouseY = 0;
   let followerX = 0, followerY = 0;
 
-  if (cursor && follower && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const isFinePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+  if (cursor && follower && !prefersReducedMotion && isFinePointer) {
     document.addEventListener('mousemove', (e) => {
       mouseX = e.clientX;
       mouseY = e.clientY;
@@ -139,15 +142,43 @@ document.addEventListener('DOMContentLoaded', () => {
   const navClose = document.getElementById('nav-close');
   const navList = document.querySelector('.nav__list');
 
+  function openMenu() {
+    navList?.classList.add('show');
+    navToggle?.setAttribute('aria-expanded', 'true');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeMenu() {
+    navList?.classList.remove('show');
+    navToggle?.setAttribute('aria-expanded', 'false');
+    document.body.style.overflow = '';
+  }
+
   if (navToggle && navList) {
-    navToggle.addEventListener('click', () => navList.classList.add('show'));
+    navToggle.addEventListener('click', openMenu);
+    navToggle.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        openMenu();
+      }
+    });
   }
   if (navClose && navList) {
-    navClose.addEventListener('click', () => navList.classList.remove('show'));
+    navClose.addEventListener('click', closeMenu);
+    navClose.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        closeMenu();
+      }
+    });
   }
 
   document.querySelectorAll('.nav__link').forEach(link => {
-    link.addEventListener('click', () => navList?.classList.remove('show'));
+    link.addEventListener('click', closeMenu);
+  });
+
+  // Close menu on Escape
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeMenu();
   });
 
   // ---------- DARK/LIGHT THEME ----------
@@ -399,6 +430,16 @@ document.addEventListener('DOMContentLoaded', () => {
 
     card.addEventListener('mouseleave', () => {
       card.style.transform = 'perspective(1000px) rotateX(0) rotateY(0)';
+    });
+  });
+
+  // ---------- PROJECT CARD KEYBOARD ACTIVATION ----------
+  document.querySelectorAll('.project-card__link').forEach(link => {
+    link.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        link.click();
+      }
     });
   });
 
