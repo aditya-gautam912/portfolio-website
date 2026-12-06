@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Case Study: Jarvis AI Assistant — Voice-controlled personal assistant with NLP and speech recognition by Aditya Gautam">
+  <meta name="keywords" content="Aditya Gautam, Jarvis AI, Voice Assistant, NLP, Python, Case Study, Portfolio">
+  <title>Jarvis AI Assistant | Aditya Gautam | Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%BB%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+  <div class="noise"></div>
+  <div class="orb orb--1"></div>
+  <div class="orb orb--2"></div>
+  <div class="orb orb--3"></div>
+
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="index.html" class="nav__logo">Aditya<span class="nav__logo-dot">.</span></a>
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="index.html#home" class="nav__link">Home</a></li>
+          <li class="nav__item"><a href="index.html#about" class="nav__link">About</a></li>
+          <li class="nav__item"><a href="index.html#skills" class="nav__link">Skills</a></li>
+          <li class="nav__item"><a href="index.html#projects" class="nav__link">Work</a></li>
+          <li class="nav__item"><a href="index.html#experience" class="nav__link">Journey</a></li>
+          <li class="nav__item"><a href="index.html#contact" class="nav__link">Contact</a></li>
+        </ul>
+        <div class="nav__close" id="nav-close" role="button" aria-label="Close navigation menu"><i class="fa-solid fa-xmark"></i></div>
+      </div>
+      <div class="nav__btns">
+        <i class="fa-solid fa-moon change-theme" id="theme-button" role="button" aria-label="Toggle dark mode"></i>
+        <div class="nav__toggle" id="nav-toggle" role="button" aria-label="Toggle navigation menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home" style="padding-top: 120px;">
+      <div class="hero__overlay"></div>
+      <div class="hero__content container">
+        <div class="hero__text">
+          <span class="hero__badge" data-reveal="fade-up">Case Study</span>
+          <h1 class="hero__title" data-reveal="fade-up" data-delay="200">
+            Jarvis AI Assistant
+          </h1>
+          <p class="hero__desc" data-reveal="fade-up" data-delay="400">
+            A voice-controlled personal assistant that automates system tasks and answers queries using NLP — built entirely in Python.
+          </p>
+          <div class="hero__actions" data-reveal="fade-up" data-delay="600">
+            <a href="https://github.com/aditya-gautam912/jarvis_ai_assistant" target="_blank" class="btn btn--primary">
+              <span>View Source</span>
+              <i class="fa-brands fa-github"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding: 4rem 0;">
+      <div class="container">
+        
+        <div class="case-study__grid" data-reveal="fade-up">
+          <div class="case-study__col">
+            <h2>Overview</h2>
+            <p>
+              Jarvis AI is a voice-controlled desktop assistant that listens to voice commands, processes them using Natural Language Processing, and executes system-level tasks — from opening applications and searching the web to answering general knowledge questions. The goal was to create a hands-free interface for everyday computer interactions.
+            </p>
+            
+            <div class="case-study__meta">
+              <div class="meta-item">
+                <span class="meta-label">Role</span>
+                <span class="meta-value">Solo Developer</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Duration</span>
+                <span class="meta-value">3 weeks</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Status</span>
+                <span class="meta-value">Completed</span>
+              </div>
+            </div>
+          </div>
+          <div class="case-study__col">
+            <h2>Tech Stack</h2>
+            <div class="tech-tags">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">NLP (NLTK)</span>
+              <span class="tech-tag">Speech Recognition</span>
+              <span class="tech-tag">PyAudio</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-study__section" data-reveal="fade-up" data-delay="100">
+          <h2>The Problem</h2>
+          <p>
+            Performing repetitive system tasks — opening apps, searching files, checking the weather, or querying general knowledge — requires multiple clicks and keyboard input. For users with accessibility needs or those multitasking, a voice-first interface can significantly reduce friction.
+          </p>
+        </div>
+
+        <div class="case-study__section" data-reveal="fade-up" data-delay="200">
+          <h2>My Approach</h2>
+          <p>
+            I built Jarvis as a modular Python application with three core layers: <strong>listening</strong> (capture audio via microphone), <strong>understanding</strong> (process speech-to-text and extract intent via NLP), and <strong>acting</strong> (execute system commands or fetch information).
+          </p>
+          <div class="case-study__steps">
+            <div class="step">
+              <span class="step__num">01</span>
+              <div class="step__content">
+                <h3>Voice Capture</h3>
+                <p>Used SpeechRecognition + PyAudio to stream microphone input and convert speech to text in real time.</p>
+              </div>
+            </div>
+            <div class="step">
+              <span class="step__num">02</span>
+              <div class="step__content">
+                <h3>Intent Processing</h3>
+                <p>Applied NLTK for tokenization and keyword matching to classify user intent (open app, search web, tell joke, etc.).</p>
+              </div>
+            </div>
+            <div class="step">
+              <span class="step__num">03</span>
+              <div class="step__content">
+                <h3>Task Execution</h3>
+                <p>Mapped intents to system actions using os/subprocess modules and web queries via webbrowser + Wikipedia API.</p>
+              </div>
+            </div>
+            <div class="step">
+              <span class="step__num">04</span>
+              <div class="step__content">
+                <h3>Voice Feedback</h3>
+                <p>Integrated pyttsx3 for text-to-speech responses so Jarvis can talk back to the user.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-study__section" data-reveal="fade-up" data-delay="300">
+          <h2>Results</h2>
+          <p>
+            Jarvis successfully handles 15+ voice commands with ~85% accuracy on clear audio. System tasks (app launch, file search) complete in under 2 seconds from voice trigger to execution.
+          </p>
+          <div class="results-grid">
+            <div class="result-card">
+              <span class="result__num">15+</span>
+              <span class="result__label">voice commands supported</span>
+            </div>
+            <div class="result-card">
+              <span class="result__num">&lt;2s</span>
+              <span class="result__label">avg response time</span>
+            </div>
+            <div class="result-card">
+              <span class="result__num">85%</span>
+              <span class="result__label">command recognition accuracy</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-study__section" data-reveal="fade-up" data-delay="400">
+          <h2>Key Learnings</h2>
+          <ul class="learnings-list">
+            <li>Audio streaming and speech-to-text require careful handling of ambient noise and microphone permissions.</li>
+            <li>Rule-based NLP works well for constrained command sets but scales poorly — intent classification is the bottleneck.</li>
+            <li>Text-to-speech feedback dramatically improves the conversational feel of a voice assistant.</li>
+            <li>Modular architecture (listen → understand → act) makes it easy to add new commands without refactoring.</li>
+          </ul>
+        </div>
+
+        <div class="case-study__cta" data-reveal="fade-up" data-delay="500">
+          <a href="index.html#projects" class="btn btn--primary">
+            <span>Back to My Work</span>
+            <i class="fa-solid fa-arrow-left"></i>
+          </a>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <a href="index.html" class="nav__logo">Aditya<span class="nav__logo-dot">.</span></a>
+          <p class="footer__tagline">Building intelligent systems for tomorrow.</p>
+        </div>
+        <ul class="footer__links">
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#projects">Work</a></li>
+          <li><a href="index.html#experience">Journey</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+        <div class="footer__social">
+          <a href="https://github.com/aditya-gautam912" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/aditya-gautam-769900313/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://twitter.com" target="_blank" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; 2026 Aditya Gautam. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" class="scroll-top" id="scroll-top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </a>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
