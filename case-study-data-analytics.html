@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Case Study: Data Analytics Dashboard — Interactive data visualization platform by Aditya Gautam">
+  <meta name="keywords" content="Aditya Gautam, Data Analytics, Plotly, Dash, Python, Case Study, Portfolio">
+  <title>Data Analytics Dashboard | Aditya Gautam | Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%BB%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+  <div class="noise"></div>
+  <div class="orb orb--1"></div>
+  <div class="orb orb--2"></div>
+  <div class="orb orb--3"></div>
+
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="index.html" class="nav__logo">Aditya<span class="nav__logo-dot">.</span></a>
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="index.html#home" class="nav__link">Home</a></li>
+          <li class="nav__item"><a href="index.html#about" class="nav__link">About</a></li>
+          <li class="nav__item"><a href="index.html#skills" class="nav__link">Skills</a></li>
+          <li class="nav__item"><a href="index.html#projects" class="nav__link">Work</a></li>
+          <li class="nav__item"><a href="index.html#experience" class="nav__link">Journey</a></li>
+          <li class="nav__item"><a href="index.html#contact" class="nav__link">Contact</a></li>
+        </ul>
+        <div class="nav__close" id="nav-close" role="button" aria-label="Close navigation menu"><i class="fa-solid fa-xmark"></i></div>
+      </div>
+      <div class="nav__btns">
+        <i class="fa-solid fa-moon change-theme" id="theme-button" role="button" aria-label="Toggle dark mode"></i>
+        <div class="nav__toggle" id="nav-toggle" role="button" aria-label="Toggle navigation menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home" style="padding-top: 120px;">
+      <div class="hero__overlay"></div>
+      <div class="hero__content container">
+        <div class="hero__text">
+          <span class="hero__badge" data-reveal="fade-up">Case Study</span>
+          <h1 class="hero__title" data-reveal="fade-up" data-delay="200">
+            Data Analytics Dashboard
+          </h1>
+          <p class="hero__desc" data-reveal="fade-up" data-delay="400">
+            Interactive dashboard for visualizing complex datasets to enable data-driven decision making.
+          </p>
+          <div class="hero__actions" data-reveal="fade-up" data-delay="600">
+            <a href="https://github.com/aditya-gautam912/data_analysis_dashboard" target="_blank" class="btn btn--primary">
+              <span>View Source</span>
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://dataanalysisdashboard-mx5gpabkgccuahvv5gg6nr.streamlit.app" target="_blank" class="btn btn--ghost">
+              <span>Live Demo</span>
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding: 4rem 0;">
+      <div class="container">
+        
+        <div class="case-study__grid" data-reveal="fade-up">
+          <div class="case-study__col">
+            <h2>Overview</h2>
+            <p>
+              A data analytics dashboard that transforms raw datasets into interactive visualizations. Users can upload CSV/Excel files, explore data through dynamic charts, apply filters, and export insights — all without writing code. Built to help non-technical users make data-driven decisions quickly.
+            </p>
+            
+            <div class="case-study__meta">
+              <div class="meta-item">
+                <span class="meta-label">Role</span>
+                <span class="meta-value">Solo Developer</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Duration</span>
+                <span class="meta-value">4 weeks</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Status</span>
+                <span class="meta-value">Deployed</span>
+              </div>
+            </div>
+          </div>
+          <div class="case-study__col">
+            <h2>Tech Stack</h2>
+            <div class="tech-tags">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Plotly</span>
+              <span class="tech-tag">Dash</span>
+              <span class="tech-tag">Pandas</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-study__section" data-reveal="fade-up" data-delay="100">
+          <h2>The Problem</h2>
+          <p>
+            Teams sitting on valuable data often lack the technical skills to explore it. Existing BI tools are expensive, complex, or require SQL knowledge. There was a need for a lightweight, self-serve dashboard where anyone could upload a dataset and instantly see meaningful visualizations.
+          </p>
+        </div>
+
+        <div class="case-study__section" data-reveal="fade-up" data-delay="200">
+          <h2>My Approach</h2>
+          <p>
+            I built a full-stack Python application using Dash for the interactive frontend and Plotly for rich visualizations. Pandas handles data cleaning and transformation on the backend.
+          </p>
+          <div class="case-study__steps">
+            <div class="step">
+              <span class="step__num">01</span>
+              <div class="step__content">
+                <h3>Data Ingestion</h3>
+                <p>File upload component accepts CSV and Excel files, validated and loaded into Pandas DataFrames with automatic type inference.</p>
+              </div>
+            </div>
+            <div class="step">
+              <span class="step__num">02</span>
+              <div class="step__content">
+                <h3>Visualization Engine</h3>
+                <p>Plotly generates interactive charts — bar, line, scatter, pie, and histogram — with hover details, zoom, and export options.</p>
+              </div>
+            </div>
+            <div class="step">
+              <span class="step__num">03</span>
+              <div class="step__content">
+                <h3>Filtering & Exploration</h3>
+                <p>Dynamic dropdowns and date-range pickers let users slice data by category, value, or time period without refreshing.</p>
+              </div>
+            </div>
+            <div class="step">
+              <span class="step__num">04</span>
+              <div class="step__content">
+                <h3>Export & Share</h3>
+                <p>Filtered views and charts can be downloaded as PNG or CSV for reports and presentations.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-study__section" data-reveal="fade-up" data-delay="300">
+          <h2>Results</h2>
+          <p>
+            The dashboard handles datasets up to 100K rows with sub-second filter response. Users can explore data in under 30 seconds from upload to first insight.
+          </p>
+          <div class="results-grid">
+            <div class="result-card">
+              <span class="result__num">100K+</span>
+              <span class="result__label">rows handled smoothly</span>
+            </div>
+            <div class="result-card">
+              <span class="result__num">6</span>
+              <span class="result__label">chart types supported</span>
+            </div>
+            <div class="result-card">
+              <span class="result__num">&lt;30s</span>
+              <span class="result__label">upload to first insight</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-study__section" data-reveal="fade-up" data-delay="400">
+          <h2>Key Learnings</h2>
+          <ul class="learnings-list">
+            <li>Client-side filtering with Dash callbacks keeps the UI responsive without constant server round-trips.</li>
+            <li>Pandas profiling upfront catches data quality issues (missing values, wrong types) before visualization.</li>
+            <li>Plotly's interactive features (zoom, hover, export) significantly increase user engagement vs static charts.</li>
+            <li>Memory management matters — large DataFrames need downsampling for browser-side rendering.</li>
+          </ul>
+        </div>
+
+        <div class="case-study__cta" data-reveal="fade-up" data-delay="500">
+          <a href="index.html#projects" class="btn btn--primary">
+            <span>Back to My Work</span>
+            <i class="fa-solid fa-arrow-left"></i>
+          </a>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <a href="index.html" class="nav__logo">Aditya<span class="nav__logo-dot">.</span></a>
+          <p class="footer__tagline">Building intelligent systems for tomorrow.</p>
+        </div>
+        <ul class="footer__links">
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#projects">Work</a></li>
+          <li><a href="index.html#experience">Journey</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+        <div class="footer__social">
+          <a href="https://github.com/aditya-gautam912" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/aditya-gautam-769900313/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://twitter.com" target="_blank" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; 2026 Aditya Gautam. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" class="scroll-top" id="scroll-top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </a>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>

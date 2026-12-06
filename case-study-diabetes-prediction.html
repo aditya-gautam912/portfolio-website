@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Case Study: Diabetes Prediction — ML-powered health risk assessment by Aditya Gautam">
+  <meta name="keywords" content="Aditya Gautam, Diabetes Prediction, Machine Learning, scikit-learn, Streamlit, Case Study, Portfolio">
+  <title>Diabetes Prediction | Aditya Gautam | Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%BB%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+  <div class="noise"></div>
+  <div class="orb orb--1"></div>
+  <div class="orb orb--2"></div>
+  <div class="orb orb--3"></div>
+
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="index.html" class="nav__logo">Aditya<span class="nav__logo-dot">.</span></a>
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="index.html#home" class="nav__link">Home</a></li>
+          <li class="nav__item"><a href="index.html#about" class="nav__link">About</a></li>
+          <li class="nav__item"><a href="index.html#skills" class="nav__link">Skills</a></li>
+          <li class="nav__item"><a href="index.html#projects" class="nav__link">Work</a></li>
+          <li class="nav__item"><a href="index.html#experience" class="nav__link">Journey</a></li>
+          <li class="nav__item"><a href="index.html#contact" class="nav__link">Contact</a></li>
+        </ul>
+        <div class="nav__close" id="nav-close" role="button" aria-label="Close navigation menu"><i class="fa-solid fa-xmark"></i></div>
+      </div>
+      <div class="nav__btns">
+        <i class="fa-solid fa-moon change-theme" id="theme-button" role="button" aria-label="Toggle dark mode"></i>
+        <div class="nav__toggle" id="nav-toggle" role="button" aria-label="Toggle navigation menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home" style="padding-top: 120px;">
+      <div class="hero__overlay"></div>
+      <div class="hero__content container">
+        <div class="hero__text">
+          <span class="hero__badge" data-reveal="fade-up">Case Study</span>
+          <h1 class="hero__title" data-reveal="fade-up" data-delay="200">
+            Diabetes Prediction
+          </h1>
+          <p class="hero__desc" data-reveal="fade-up" data-delay="400">
+            Machine-learning web app that predicts diabetes risk from clinical measurements, with cross-validation, hyperparameter tuning, and an interactive risk-gauge dashboard.
+          </p>
+          <div class="hero__actions" data-reveal="fade-up" data-delay="600">
+            <a href="https://github.com/aditya-gautam912/diabetes-prediction" target="_blank" class="btn btn--primary">
+              <span>View Source</span>
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://diabetes-prediction-gh7vmdsdp9wrpxd6e4vudv.streamlit.app/" target="_blank" class="btn btn--ghost">
+              <span>Live Demo</span>
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding: 4rem 0;">
+      <div class="container">
+        
+        <div class="case-study__grid" data-reveal="fade-up">
+          <div class="case-study__col">
+            <h2>Overview</h2>
+            <p>
+              A machine-learning web application that assesses diabetes risk from clinical measurements such as glucose level, BMI, age, and blood pressure. The app trains and compares multiple models, applies cross-validation and hyperparameter tuning, and presents results through an interactive risk-gauge dashboard built with Streamlit and Plotly.
+            </p>
+            
+            <div class="case-study__meta">
+              <div class="meta-item">
+                <span class="meta-label">Role</span>
+                <span class="meta-value">ML Developer</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Duration</span>
+                <span class="meta-value">3 weeks</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Status</span>
+                <span class="meta-value">Deployed</span>
+              </div>
+            </div>
+          </div>
+          <div class="case-study__col">
+            <h2>Tech Stack</h2>
+            <div class="tech-tags">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">scikit-learn</span>
+              <span class="tech-tag">Pandas</span>
+              <span class="tech-tag">Streamlit</span>
+              <span class="tech-tag">Plotly</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-study__section" data-reveal="fade-up" data-delay="100">
+          <h2>The Problem</h2>
+          <p>
+            Early diabetes detection can prevent complications, but clinical risk assessments are often inaccessible outside medical settings. There was a need for an accessible, explainable tool that estimates diabetes risk from basic health metrics anyone can measure.
+          </p>
+        </div>
+
+        <div class="case-study__section" data-reveal="fade-up" data-delay="200">
+          <h2>My Approach</h2>
+          <p>
+            I trained and compared multiple classification models on clinical data, then selected the best performer through cross-validation and hyperparameter tuning. The final model is exposed through a Streamlit interface with real-time risk visualization.
+          </p>
+          <div class="case-study__steps">
+            <div class="step">
+              <span class="step__num">01</span>
+              <div class="step__content">
+                <h3>Data Preparation</h3>
+                <p>Cleaned clinical dataset, handled missing values, and engineered relevant features for model training.</p>
+              </div>
+            </div>
+            <div class="step">
+              <span class="step__num">02</span>
+              <div class="step__content">
+                <h3>Model Comparison</h3>
+                <p>Trained Logistic Regression, Random Forest, SVM, and XGBoost models to compare accuracy and recall.</p>
+              </div>
+            </div>
+            <div class="step">
+              <span class="step__num">03</span>
+              <div class="step__content">
+                <h3>Cross-Validation & Tuning</h3>
+                <p>Applied k-fold cross-validation and GridSearchCV to select optimal hyperparameters and reduce overfitting.</p>
+              </div>
+            </div>
+            <div class="step">
+              <span class="step__num">04</span>
+              <div class="step__content">
+                <h3>Risk Dashboard</h3>
+                <p>Built a Streamlit app with Plotly risk gauges that visualize prediction probability and key risk factors.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-study__section" data-reveal="fade-up" data-delay="300">
+          <h2>Results</h2>
+          <p>
+            The final model achieves strong predictive performance with balanced precision and recall, suitable for preliminary risk screening. The interactive dashboard lets users adjust inputs and see risk changes in real time.
+          </p>
+          <div class="results-grid">
+            <div class="result-card">
+              <span class="result__num">4</span>
+              <span class="result__label">models compared</span>
+            </div>
+            <div class="result-card">
+              <span class="result__num">k-fold</span>
+              <span class="result__label">cross-validation applied</span>
+            </div>
+            <div class="result-card">
+              <span class="result__num">Real-time</span>
+              <span class="result__label">risk gauge updates</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-study__section" data-reveal="fade-up" data-delay="400">
+          <h2>Key Learnings</h2>
+          <ul class="learnings-list">
+            <li>Recall matters more than precision for medical screening — missing a positive case is costlier than a false alarm.</li>
+            <li>Cross-validation prevents overoptimistic accuracy estimates from a single train/test split.</li>
+            <li>Feature scaling is essential when comparing distance-based models (SVM, KNN) with tree-based models.</li>
+            <li>Streamlit + Plotly makes it easy to turn a trained ML model into an interactive tool without frontend work.</li>
+          </ul>
+        </div>
+
+        <div class="case-study__cta" data-reveal="fade-up" data-delay="500">
+          <a href="index.html#projects" class="btn btn--primary">
+            <span>Back to My Work</span>
+            <i class="fa-solid fa-arrow-left"></i>
+          </a>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <a href="index.html" class="nav__logo">Aditya<span class="nav__logo-dot">.</span></a>
+          <p class="footer__tagline">Building intelligent systems for tomorrow.</p>
+        </div>
+        <ul class="footer__links">
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#projects">Work</a></li>
+          <li><a href="index.html#experience">Journey</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+        <div class="footer__social">
+          <a href="https://github.com/aditya-gautam912" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/aditya-gautam-769900313/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://twitter.com" target="_blank" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; 2026 Aditya Gautam. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" class="scroll-top" id="scroll-top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </a>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
